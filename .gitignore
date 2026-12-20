@@ -1,0 +1,14 @@
+# Local dependencies & build outputs
+.deps/
+build/
+target/
+*.exe
+*.dll
+*.lib
+*.a
+
+# Private keys & personal configs (NEVER push)
+keys/
+*.key
+*.pem
+*.secret.json
