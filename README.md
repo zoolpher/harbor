@@ -1,6 +1,6 @@
 # HARBOR
 
-
+```text
 E:\@tech\0ground\harbor\
 │
 ├── env.ps1                            [created - empty right now]
@@ -73,3 +73,4 @@ E:\@tech\0ground\harbor\
 │   └── wsl-test-setup.sh              (Stage 1 Ubuntu WSL test setup)
 │
 └── build\                             (Compiled .exe & Linux binaries)
+```
